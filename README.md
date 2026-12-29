@@ -74,7 +74,7 @@ Example preview:
 
 - Alphabetic filenames are grouped by uppercase initial, for example `Book.pdf` -> `B/`.
 - Filenames beginning with a digit are grouped under `0-9/`.
-- Hidden names beginning with `.`, names beginning with punctuation, and trailing-dot names are grouped under `Misc/`.
+- Hidden names beginning with `.`, or names beginning with punctuation, are grouped under `Misc/`.
 
 ### Extension mode
 
